@@ -35,8 +35,6 @@
 			<groupId>com.critical-hit</groupId>
 			<artifactId>lib</artifactId>
 			<version>0.0.2-SNAPSHOT</version>
-			<scope>system</scope>
-			<systemPath>${project.basedir}/lib/lib-0.0.2-SNAPSHOT.jar</systemPath>
 		</dependency>
 		<dependency>
 			<groupId>org.springframework.boot</groupId>

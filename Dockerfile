@@ -3,9 +3,16 @@ FROM maven:3.9.9-eclipse-temurin-21 AS build
 
 WORKDIR /jogo
 
+COPY lib ./lib
+RUN mvn install:install-file \
+    -Dfile=lib/lib-0.0.2-SNAPSHOT.jar \
+    -DgroupId=com.critical-hit \
+    -DartifactId=lib \
+    -Dversion=0.0.2-SNAPSHOT \
+    -Dpackaging=jar
+
 COPY pom.xml .
 COPY src ./src
-COPY lib ./lib
 
 RUN mvn clean package -DskipTests
 
