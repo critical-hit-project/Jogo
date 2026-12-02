@@ -65,3 +65,22 @@ Formato `ErroResponse` (`status`, `mensagem`, `path`, `timestamp`): **400** corp
 ```powershell
 .\mvnw.cmd test
 ```
+
+## Dados padrão (migration V2)
+
+O arquivo `V2__inserir_jogos_padrao.sql` cria 10 jogos ao subir o serviço.
+
+| id | Jogo | Preço | Habilitado |
+|---|---|---|---|
+| 1 | The Legend of Zelda: Breath of the Wild | 249,90 | sim |
+| 2 | Hollow Knight | 46,99 | sim |
+| 3 | Celeste | 36,99 | sim |
+| 4 | Stardew Valley | 24,99 | sim |
+| 5 | The Witcher 3: Wild Hunt | 79,90 | sim |
+| 6 | Hades | 73,99 | sim |
+| 7 | DOOM Eternal | 99,90 | sim |
+| 8 | Minecraft | 129,90 | sim |
+| 9 | Forza Horizon 5 | 199,90 | sim |
+| 10 | Fortnite Battle Pass | 59,90 | **não** (serve para testar jogo indisponível) |
+
+Para recriar os dados do zero: `docker compose down -v` na pasta `loja-api`.
